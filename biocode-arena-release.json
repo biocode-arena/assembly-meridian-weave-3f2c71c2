@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "3f2c71c2c1d8b48e110d5ef8a7912903a66aa6cbda845cffbadb318cb316e580",
+  "bench": "assembly",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.175.0",
+    "context": "none",
+    "development_id": "20261212T122508384301_assembly_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "85afacbe1664fef248f2da72de0c13a94bf044943a97e965fe7837e3e7f4ee21",
+    "mode": "agent",
+    "model": "gpt-rosalind-astra",
+    "prompt_sha256": "e299a1919d55f7ac8b425114114a7c07c32f08e9530759b71a226185dfa16aee",
+    "reasoning_effort": "xhigh"
+  },
+  "schema_version": 1,
+  "software": "Meridian Weave"
+}
